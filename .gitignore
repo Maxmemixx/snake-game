@@ -1,0 +1,30 @@
+# CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled output
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+
+# OS
+.DS_Store
+Thumbs.db
