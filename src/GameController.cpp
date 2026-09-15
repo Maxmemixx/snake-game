@@ -39,14 +39,15 @@ void GameController::initialize()
     gameObjects.push_back(snake.get());
     gameObjects.push_back(food.get());
 
-    playButton = std::make_unique<Button>("Play", sf::Vector2f(500, 350));
-    quitButton = std::make_unique<Button>("Quit", sf::Vector2f(500, 550));
-    playAgainButton = std::make_unique<Button>("Play again", sf::Vector2f(390, 400));
-
     if (!font.loadFromFile("assets/Anta-Regular.ttf"))
     {
         std::cout << "Failed to load font: Anta-Regular.ttf." << std::endl;
     }
+
+    playButton = std::make_unique<Button>("Play", sf::Vector2f(500, 450));
+    quitButton = std::make_unique<Button>("Quit", sf::Vector2f(500, 625));
+    playAgainButton = std::make_unique<Button>("Play again", sf::Vector2f(390, 475));
+
     pauseText.setFont(font);
     pauseText.setString("Paused");
     pauseText.setCharacterSize(100);
@@ -69,13 +70,13 @@ void GameController::initialize()
     scoreText.setString("Score: " + std::to_string(score));
     scoreText.setCharacterSize(50);
     scoreText.setFillColor(sf::Color::White);
-    scoreText.setPosition(500, 270);
+    scoreText.setPosition(500, 300);
 
     highscoreText.setFont(font);
     highscoreText.setString("Highscore: " + std::to_string(highscore));
     highscoreText.setCharacterSize(50);
     highscoreText.setFillColor(sf::Color::White);
-    highscoreText.setPosition(450, 340);
+    highscoreText.setPosition(450, 375);
 }
 
 GameController::GameController()
@@ -113,7 +114,6 @@ void GameController::run()
 
 void GameController::processEvents()
 {
-
     sf::Event event;
     while (window.pollEvent(event)) 
     {
