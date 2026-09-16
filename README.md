@@ -4,12 +4,12 @@ The classic game Snake game built using C++ and SFML.
 
 ## Controls
 
-W = Move up
-A = Move left
-S = Move down
-D = Move right
-P = Pause / resume
-Escape = Close the game
+- W = Move up
+- A = Move left
+- S = Move down
+- D = Move right
+- P = Pause / resume
+- Escape = Close the game
 
 Use the mouse to interact with menu buttons.
 
