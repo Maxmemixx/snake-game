@@ -1,6 +1,6 @@
 # Snake
 
-The classic game Snake game built using C++ and SFML.
+The classic game Snake built using C++ and SFML.
 
 ## Controls
 
